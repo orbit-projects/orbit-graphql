@@ -28,6 +28,7 @@ dev = [
   "ruff>=0.8,<1",
   "mypy>=1.13,<2",
   "orbit-testing>=0.1.0a1,<0.2",
+  "pip-audit>=2.9,<3",
 ]
 
 [tool.hatch.build.targets.wheel]
@@ -35,6 +36,7 @@ packages = ["src/orbit_graphql"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 
 [tool.ruff]

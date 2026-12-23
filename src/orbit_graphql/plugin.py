@@ -257,8 +257,8 @@ class GraphQLPlugin(Plugin):
     async def _review_policy(self, _: Mapping[str, object]) -> ControlResult:
         """Present non-secret endpoint policy without executing a query or exposing schema data."""
         return ControlResult(
-            "GraphQL endpoint policy is configured.",
-            (
+            summary="GraphQL endpoint policy is configured.",
+            details=(
                 f"path: {self.path}",
                 f"required_roles: {', '.join(sorted(self.roles)) or 'none'}",
                 f"introspection_enabled: {str(self.allow_introspection).lower()}",
