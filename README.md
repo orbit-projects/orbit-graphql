@@ -8,7 +8,8 @@ server or web framework. See the [GraphQL-core documentation](https://graphql-co
 ## Install and configure
 
 ```bash
-python -m pip install orbit-core orbit-graphql
+# Run from the Orbit workspace root after checking out these sibling repositories.
+python -m pip install -e ./orbit-core -e ./orbit-graphql
 ```
 
 Register a schema explicitly. Resolvers receive the Orbit `Request` in `info.context`, so they can
