@@ -4,6 +4,10 @@ All notable changes to Orbit GraphQL are recorded here.
 
 ## [Unreleased]
 
+### Documentation
+
+- Remove sibling-checkout paths from development instructions.
+
 ### Fixed
 
 - Construct GraphQL policy control results with Core's keyword-only fields.

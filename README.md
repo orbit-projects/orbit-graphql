@@ -71,8 +71,10 @@ The package-specific guides cover [architecture](docs/architecture/overview.md),
 
 ## Development
 
+Install Orbit Core and `orbit-testing` from the package sources configured for development. Then run:
+
 ```bash
-python -m pip install -e ../orbit-core -e ../orbit-testing -e '.[dev]'
+python -m pip install -e '.[dev]'
 pytest
 ruff check src tests
 mypy
