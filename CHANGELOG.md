@@ -6,7 +6,7 @@ All notable changes to Orbit GraphQL are recorded here.
 
 ### Documentation
 
-- Remove sibling-checkout paths from development instructions.
+- Remove sibling-checkout paths from installation and development instructions.
 
 ### Fixed
 
