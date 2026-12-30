@@ -201,7 +201,9 @@ class GraphQLPlugin(Plugin):
         )
         self._max_tokens = self._bounded_int("max_tokens", max_tokens, 1, MAX_GRAPHQL_TOKENS)
         self._max_depth = self._bounded_int("max_depth", max_depth, 1, MAX_GRAPHQL_DEPTH)
-        self._max_fields = self._bounded_int("max_fields", max_fields, 1, 5_000)
+        self._max_fields = self._bounded_int(
+            "max_fields", max_fields, 1, MAX_GRAPHQL_FIELDS
+        )
         self._max_concurrent_requests = self._bounded_int(
             "max_concurrent_requests", max_concurrent_requests, 1, MAX_GRAPHQL_CONCURRENCY
         )

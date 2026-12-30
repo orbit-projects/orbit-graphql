@@ -15,7 +15,7 @@ from orbit import Application, ApplicationConfig
 from orbit.asgi import ASGIApplication
 from orbit_testing import TestClient
 
-from orbit_graphql import GraphQLPlugin
+from orbit_graphql import MAX_GRAPHQL_FIELDS, GraphQLPlugin
 
 
 def schema_for(resolve_greeting: object = None) -> GraphQLSchema:
@@ -270,3 +270,5 @@ async def test_default_role_is_required_and_configuration_limits_are_strict() ->
     assert "introspection_enabled: false" in result.details
     with pytest.raises(ValueError, match="integer"):
         GraphQLPlugin(schema_for(), max_tokens=True)  # type: ignore[arg-type]
+    with pytest.raises(ValueError, match="max_fields"):
+        GraphQLPlugin(schema_for(), max_fields=MAX_GRAPHQL_FIELDS + 1)
